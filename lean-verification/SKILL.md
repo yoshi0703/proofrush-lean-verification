@@ -7,6 +7,8 @@ description: Research open mathematical problems from discovery or a supplied st
 
 Use [the research workflow](references/research-workflow.md) when asked to find a problem, investigate an open question, or turn a verified result into a paper. Start at the requested stage and use the evidence already available. For a Lean-only request, use the checks below.
 
+When the active ProofRush checkout contains `scripts/research_run.py`, use [the ProofRush runner](references/proofrush-runner.md) for local orchestration and resume. Apply the same research and evidence requirements when coordinating a project manually.
+
 ## Lean verification
 
 1. **Fix the claim before proving it.** Record the source and exact claim, including the domain, quantifiers, conventions, and exceptions. In an existing project, locate its canonical statement and preserve it. When formalizing a new claim, put the statement in a separate module or define it as a named proposition. Keep the proof in a separate module.
