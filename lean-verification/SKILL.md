@@ -1,9 +1,13 @@
 ---
 name: lean-verification
-description: Formalize or verify a mathematical statement, proof, or counterexample in Lean 4. Use when matching an informal claim to a Lean theorem, auditing its assumptions, or reproducing a Lean proof.
+description: Research open mathematical problems from discovery or a supplied statement through proof, Lean 4 verification, and a reproducible manuscript. Also use for focused Lean formalization, proof audits, and independent replay.
 ---
 
-# Lean verification
+# Mathematical research with Lean
+
+Use [the research workflow](references/research-workflow.md) when asked to find a problem, investigate an open question, or turn a verified result into a paper. Start at the requested stage and use the evidence already available. For a Lean-only request, use the checks below.
+
+## Lean verification
 
 1. **Fix the claim before proving it.** Record the source and exact claim, including the domain, quantifiers, conventions, and exceptions. In an existing project, locate its canonical statement and preserve it. When formalizing a new claim, put the statement in a separate module or define it as a named proposition. Keep the proof in a separate module.
 2. **Audit the translation.** Compare each hypothesis and conclusion against the source. Check empty types, impossible hypotheses, natural-number subtraction, division by zero, implicit coercions, and vacuous quantification where relevant. For a conditional theorem, try a meaningful instance satisfying its hypotheses. For a counterexample, verify every hypothesis and the negated conclusion for the same witness.
